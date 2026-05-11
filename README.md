@@ -96,8 +96,6 @@ Preferences: 3 to 8 chars, CLI-friendly, English + Portuguese-friendly,
 at least 3 candidates rooted in Romance languages.
 ```
 
-A full worked example, generated for `apache/airflow-steward`, lives in [examples/airflow-steward.md](examples/airflow-steward.md).
-
 ## Repository layout
 
 ```
@@ -107,8 +105,6 @@ A full worked example, generated for `apache/airflow-steward`, lives in [example
 │   ├── name-seed.md          # Seed generator (Phase 1)
 │   ├── collision-checker.md  # Conflict detector (Phase 2)
 │   └── name-scorer.md        # Scorer (Phase 3)
-├── examples/
-│   └── airflow-steward.md    # Worked example
 ├── LICENSE
 └── README.md
 ```
